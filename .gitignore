@@ -26,3 +26,6 @@ models/
 *.sqlite3
 *.db
 *.log
+
+# Full account export is retained locally for extraction; archive only project-scoped conversations.
+/docs/chat-archive/Personal-Expert-AI/source-exports/Экспорт чатов Dmitry.zip

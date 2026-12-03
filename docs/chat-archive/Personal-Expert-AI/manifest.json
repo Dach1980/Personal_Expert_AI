@@ -1,0 +1,273 @@
+{
+  "project_id": "g-p-6a961f5042c88191b0e3d0ad96b0530a",
+  "selection_rule": "All exported conversations whose conversation_template_id equals this ChatGPT Project ID.",
+  "conversation_count": 38,
+  "conversations": [
+    {
+      "conversation_id": "6a869712-0108-83eb-8b0a-a5a9b4a78ecd",
+      "title": "Проверка документации",
+      "created_at_utc": "2026-08-20 05:58 UTC",
+      "markdown": "chats/20260820-проверка-документации-6a869712.md",
+      "message_count": 1522
+    },
+    {
+      "conversation_id": "6a88bfe6-47b0-83eb-8783-0e13b84d1ccd",
+      "title": "Курс локального RAG",
+      "created_at_utc": "2026-08-21 21:16 UTC",
+      "markdown": "chats/20260821-курс-локального-rag-6a88bfe6.md",
+      "message_count": 82
+    },
+    {
+      "conversation_id": "6a94b67f-6168-83eb-b00d-0f2ca68a725c",
+      "title": "Проверка документации(1)",
+      "created_at_utc": "2026-08-30 23:02 UTC",
+      "markdown": "chats/20260830-проверка-документации1-6a94b67f.md",
+      "message_count": 105
+    },
+    {
+      "conversation_id": "6a950b6a-c4c8-83eb-8385-d487ac93c518",
+      "title": "Проверка документации(2)",
+      "created_at_utc": "2026-08-31 05:05 UTC",
+      "markdown": "chats/20260831-проверка-документации2-6a950b6a.md",
+      "message_count": 54
+    },
+    {
+      "conversation_id": "6a96232c-e628-83eb-b461-1d256aed3d7a",
+      "title": "Проверка документации(3)",
+      "created_at_utc": "2026-09-01 00:58 UTC",
+      "markdown": "chats/20260901-проверка-документации3-6a96232c.md",
+      "message_count": 34
+    },
+    {
+      "conversation_id": "6a96518e-5460-83eb-8ccb-d59f859b6660",
+      "title": "Проверка документации(4)",
+      "created_at_utc": "2026-09-01 04:16 UTC",
+      "markdown": "chats/20260901-проверка-документации4-6a96518e.md",
+      "message_count": 18
+    },
+    {
+      "conversation_id": "6a966aef-f8b4-83eb-8436-bb9037054b40",
+      "title": "Проверка документации(5)",
+      "created_at_utc": "2026-09-01 06:04 UTC",
+      "markdown": "chats/20260901-проверка-документации5-6a966aef.md",
+      "message_count": 151
+    },
+    {
+      "conversation_id": "6a98bc45-045c-83eb-afa9-c54d856505b2",
+      "title": "Проверка документации(6)",
+      "created_at_utc": "2026-09-03 00:16 UTC",
+      "markdown": "chats/20260903-проверка-документации6-6a98bc45.md",
+      "message_count": 121
+    },
+    {
+      "conversation_id": "6a990f94-2fe8-83eb-8a2a-ce09eb22417d",
+      "title": "Проверка документации(7)",
+      "created_at_utc": "2026-09-03 06:11 UTC",
+      "markdown": "chats/20260903-проверка-документации7-6a990f94.md",
+      "message_count": 76
+    },
+    {
+      "conversation_id": "6a9a3090-8f60-83eb-9125-94ffda72c56c",
+      "title": "Автоматическое структурное чанкование",
+      "created_at_utc": "2026-09-04 02:45 UTC",
+      "markdown": "chats/20260904-автоматическое-структурное-чанкование-6a9a3090.md",
+      "message_count": 2
+    },
+    {
+      "conversation_id": "6a9b2c57-afdc-83eb-a2f5-feef32340758",
+      "title": "Инструкция проекта Project Expert AI",
+      "created_at_utc": "2026-09-04 20:38 UTC",
+      "markdown": "chats/20260904-инструкция-проекта-project-expert-ai-6a9b2c57.md",
+      "message_count": 11
+    },
+    {
+      "conversation_id": "6a9e37c5-d014-83eb-be19-9544f0fc5c8c",
+      "title": "Проверка документации(8)",
+      "created_at_utc": "2026-09-07 04:04 UTC",
+      "markdown": "chats/20260907-проверка-документации8-6a9e37c5.md",
+      "message_count": 160
+    },
+    {
+      "conversation_id": "6a9fb299-9688-83eb-8d53-2bed67ba4500",
+      "title": "Проверка документации(9)",
+      "created_at_utc": "2026-09-08 07:00 UTC",
+      "markdown": "chats/20260908-проверка-документации9-6a9fb299.md",
+      "message_count": 35
+    },
+    {
+      "conversation_id": "6a9fe6ae-bd44-83eb-9acf-70e78dec9c3c",
+      "title": "Экспертный отчет",
+      "created_at_utc": "2026-09-08 10:42 UTC",
+      "markdown": "chats/20260908-экспертный-отчет-6a9fe6ae.md",
+      "message_count": 9
+    },
+    {
+      "conversation_id": "6aa0a69a-9214-83eb-b56f-126b04ca67e6",
+      "title": "Проверка документации(10)",
+      "created_at_utc": "2026-09-09 00:21 UTC",
+      "markdown": "chats/20260909-проверка-документации10-6aa0a69a.md",
+      "message_count": 277
+    },
+    {
+      "conversation_id": "6aa20f3c-de00-83eb-a5f9-4d129b7a32a2",
+      "title": "Проверка документации(11)",
+      "created_at_utc": "2026-09-10 02:00 UTC",
+      "markdown": "chats/20260910-проверка-документации11-6aa20f3c.md",
+      "message_count": 20
+    },
+    {
+      "conversation_id": "6aa22dc9-41d8-83ed-bbbf-6aa051acd653",
+      "title": "Проверка документации(12)",
+      "created_at_utc": "2026-09-10 04:10 UTC",
+      "markdown": "chats/20260910-проверка-документации12-6aa22dc9.md",
+      "message_count": 398
+    },
+    {
+      "conversation_id": "6ab0b3b2-4204-83eb-9318-1341c4c5a770",
+      "title": "Проверка документации(13)",
+      "created_at_utc": "2026-09-21 04:33 UTC",
+      "markdown": "chats/20260921-проверка-документации13-6ab0b3b2.md",
+      "message_count": 36
+    },
+    {
+      "conversation_id": "6ab1fa32-cc70-83eb-80a1-2e2b487b1990",
+      "title": "Проверка документации(14)",
+      "created_at_utc": "2026-09-22 03:46 UTC",
+      "markdown": "chats/20260922-проверка-документации14-6ab1fa32.md",
+      "message_count": 123
+    },
+    {
+      "conversation_id": "6ab4a506-9770-83eb-98a8-4f76e2057709",
+      "title": "Проверка документации(15)",
+      "created_at_utc": "2026-09-24 04:20 UTC",
+      "markdown": "chats/20260924-проверка-документации15-6ab4a506.md",
+      "message_count": 315
+    },
+    {
+      "conversation_id": "6abb4934-070c-83ed-8944-e7db9d0fb78e",
+      "title": "Проверка документации(16)",
+      "created_at_utc": "2026-09-29 05:14 UTC",
+      "markdown": "chats/20260929-проверка-документации16-6abb4934.md",
+      "message_count": 70
+    },
+    {
+      "conversation_id": "6abca600-7278-83ed-85b4-63a75def9a07",
+      "title": "Проверка документации(17)",
+      "created_at_utc": "2026-09-30 06:02 UTC",
+      "markdown": "chats/20260930-проверка-документации17-6abca600.md",
+      "message_count": 64
+    },
+    {
+      "conversation_id": "6abee726-3608-83eb-bfce-f7229d03934c",
+      "title": "Проверка документации(18)",
+      "created_at_utc": "2026-10-01 23:05 UTC",
+      "markdown": "chats/20261001-проверка-документации18-6abee726.md",
+      "message_count": 110
+    },
+    {
+      "conversation_id": "6ac73989-9588-83ed-832a-ad5e8823dd4a",
+      "title": "Проверка документации(19)",
+      "created_at_utc": "2026-10-08 06:34 UTC",
+      "markdown": "chats/20261008-проверка-документации19-6ac73989.md",
+      "message_count": 56
+    },
+    {
+      "conversation_id": "6ac8351a-4360-83eb-883d-3e3f6046e43d",
+      "title": "Проверка документации(20)",
+      "created_at_utc": "2026-10-09 00:28 UTC",
+      "markdown": "chats/20261009-проверка-документации20-6ac8351a.md",
+      "message_count": 87
+    },
+    {
+      "conversation_id": "6acb5c0e-5ed0-83eb-ba36-ee493deac084",
+      "title": "Проверка документации(21)",
+      "created_at_utc": "2026-10-11 09:51 UTC",
+      "markdown": "chats/20261011-проверка-документации21-6acb5c0e.md",
+      "message_count": 33
+    },
+    {
+      "conversation_id": "6acd7183-09b0-83ed-ac6c-c60f540ddff1",
+      "title": "Проверка документации(22)",
+      "created_at_utc": "2026-10-12 23:47 UTC",
+      "markdown": "chats/20261012-проверка-документации22-6acd7183.md",
+      "message_count": 14
+    },
+    {
+      "conversation_id": "6acd9801-35e4-83eb-83d0-3e4256184aa5",
+      "title": "Проверка документации(23)",
+      "created_at_utc": "2026-10-13 02:31 UTC",
+      "markdown": "chats/20261013-проверка-документации23-6acd9801.md",
+      "message_count": 22
+    },
+    {
+      "conversation_id": "6aceb3a4-7950-83eb-8784-226990e426c9",
+      "title": "Проверка документации(24)",
+      "created_at_utc": "2026-10-13 22:41 UTC",
+      "markdown": "chats/20261013-проверка-документации24-6aceb3a4.md",
+      "message_count": 32
+    },
+    {
+      "conversation_id": "6ad09f4f-719c-83ed-aa9e-97fded8c61b9",
+      "title": "Анализ новой проверки",
+      "created_at_utc": "2026-10-15 09:39 UTC",
+      "markdown": "chats/20261015-анализ-новой-проверки-6ad09f4f.md",
+      "message_count": 54
+    },
+    {
+      "conversation_id": "6ad80491-c188-83eb-aa67-1922c4eaf99c",
+      "title": "Анализ новой проверки (1)",
+      "created_at_utc": "2026-10-21 00:17 UTC",
+      "markdown": "chats/20261021-анализ-новой-проверки-1-6ad80491.md",
+      "message_count": 21
+    },
+    {
+      "conversation_id": "6ad81473-9320-83eb-9ebb-ae0cbdc901e9",
+      "title": "Анализ новой проверки (2)",
+      "created_at_utc": "2026-10-21 01:25 UTC",
+      "markdown": "chats/20261021-анализ-новой-проверки-2-6ad81473.md",
+      "message_count": 21
+    },
+    {
+      "conversation_id": "6ad8279f-9b50-83eb-9af0-5decfcb8caeb",
+      "title": "Анализ новой проверки (3)",
+      "created_at_utc": "2026-10-21 02:46 UTC",
+      "markdown": "chats/20261021-анализ-новой-проверки-3-6ad8279f.md",
+      "message_count": 22
+    },
+    {
+      "conversation_id": "6ad83505-bacc-83eb-856a-4752ae2e54e2",
+      "title": "Анализ новой проверки (4)",
+      "created_at_utc": "2026-10-21 03:44 UTC",
+      "markdown": "chats/20261021-анализ-новой-проверки-4-6ad83505.md",
+      "message_count": 146
+    },
+    {
+      "conversation_id": "6ad99a5d-b2b0-83eb-acbf-cfb7f63e1fd2",
+      "title": "Проверка пройдена успешно",
+      "created_at_utc": "2026-10-22 05:08 UTC",
+      "markdown": "chats/20261022-проверка-пройдена-успешно-6ad99a5d.md",
+      "message_count": 40
+    },
+    {
+      "conversation_id": "6ada974a-a088-83eb-9d9e-1f591ee63333",
+      "title": "Выполнение шагов проверки",
+      "created_at_utc": "2026-10-22 23:07 UTC",
+      "markdown": "chats/20261022-выполнение-шагов-проверки-6ada974a.md",
+      "message_count": 41
+    },
+    {
+      "conversation_id": "6af66f19-0ffc-83ed-892f-8e9560f68a9f",
+      "title": "Выполнение шагов проверки (1)",
+      "created_at_utc": "2026-11-13 02:00 UTC",
+      "markdown": "chats/20261113-выполнение-шагов-проверки-1-6af66f19.md",
+      "message_count": 21
+    },
+    {
+      "conversation_id": "6af69567-dbac-83ed-ad6a-7ce94bbd8915",
+      "title": "Выполнение шагов проверки (2)",
+      "created_at_utc": "2026-11-13 04:43 UTC",
+      "markdown": "chats/20261113-выполнение-шагов-проверки-2-6af69567.md",
+      "message_count": 20
+    }
+  ]
+}
